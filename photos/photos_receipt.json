@@ -1,0 +1,55 @@
+{
+ "slug": "kittys-house-of-pizza",
+ "biz": "Kitty's House of Pizza",
+ "matched_name": "Kitty's House of Pizza",
+ "matched_addr": "4059 5th Ave N, St. Petersburg, FL 33713",
+ "fid": "0x88c2e304c2ef11ad:0x3d09c8952066ca04",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-03T13:17:11-0800",
+ "count": 6,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "bytes": 72624,
+   "w": 900,
+   "h": 675,
+   "sha256": "e9f1908ecbb5bad6"
+  },
+  {
+   "file": "photo-2.jpg",
+   "bytes": 261588,
+   "w": 900,
+   "h": 675,
+   "sha256": "c157549f77c76698"
+  },
+  {
+   "file": "photo-3.jpg",
+   "bytes": 128830,
+   "w": 900,
+   "h": 675,
+   "sha256": "60864a66ea10141a"
+  },
+  {
+   "file": "photo-4.jpg",
+   "bytes": 108042,
+   "w": 900,
+   "h": 675,
+   "sha256": "d4dfa6a3471fc207"
+  },
+  {
+   "file": "photo-5.jpg",
+   "bytes": 130468,
+   "w": 900,
+   "h": 675,
+   "sha256": "400b3b9903667010"
+  },
+  {
+   "file": "photo-6.jpg",
+   "bytes": 212055,
+   "w": 900,
+   "h": 675,
+   "sha256": "7829dbd57b969942"
+  }
+ ],
+ "photos_available_on_listing": 10
+}
